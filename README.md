@@ -6,7 +6,7 @@ I graduated first in my class in Information Technology at Socotra Archipelago U
 
 ## Featured Project
 
-### National ID Issuance System
+### [National ID Issuance System](https://github.com/hammamalthokli/national-id-issuance-system)
 
 I led a four-person team and served as the primary developer for our graduation project, a web portal for national ID applications in Socotra, Yemen.
 
