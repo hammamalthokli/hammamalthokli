@@ -1,38 +1,50 @@
 # Hammam Althokli
 
-**Software Developer | IT Graduate | Former Teaching Assistant**
+**Software Developer · Former University Instructor**  
+Jeddah, Saudi Arabia · [LinkedIn](https://www.linkedin.com/in/hammamalthokli/)
 
-I graduated first in my class in Information Technology at Socotra Archipelago University. My academic interests include software engineering and data science.
+I build Arabic-language web applications and websites for organizations in Socotra, Yemen. My work ranges from a prototype that reads uploaded documents to a website that helps readers explore the Socotri language and its cultural heritage.
 
-## Featured Projects
+## Selected projects
 
 ### [National ID Issuance System](https://github.com/hammamalthokli/national-id-issuance-system)
 
-I led a four-person team and served as the primary developer for our graduation project, a web portal for national ID applications in Socotra, Yemen.
+I led a four-person team as the primary developer and systems analyst for my graduation project. We built an Arabic portal where applicants could upload documents, pay fees, book appointments, and track requests.
 
-The system enables applicants to submit documents, pay fees, schedule appointments, and track their applications online.
+We used OpenCV for image processing and EasyOCR to extract text from documents. We tested the prototype with sample data. The civil registry has not adopted it.
 
-We integrated computer vision and optical character recognition (OCR) to automate document processing and assist with verification.
+**Built with** Laravel, PHP, MySQL, Python, OpenCV, EasyOCR, and REST APIs.
 
-**Technologies:** Laravel, PHP, Python, MySQL, OpenCV, EasyOCR, REST APIs.
 ### [Socotri Language Center for Studies and Research](https://github.com/hammamalthokli/socotri-language-center)
 
-I independently designed, developed, and deployed a WordPress-based website dedicated to preserving the Socotri language and cultural heritage.
+I designed and launched the Center’s Arabic WordPress website. Readers can search research projects and browse articles on oral traditions, architecture, and folk arts. I maintain the site and provide technical support for the Center’s online events as a volunteer.
 
-I am responsible for website administration, domain management, hosting configuration, and ongoing maintenance.
+[Visit the Language Center](https://socotrilanguage.center/)
 
-**Technologies:** WordPress, Web Design, Web Hosting, Domain Management.
+### [Socotra Council Website](https://github.com/hammamalthokli/socotra-council-website)
 
-[Live Website](https://www.socotrilanguage.center/)
+The Council commissioned me to build its Arabic WordPress website. I registered the domain, configured hosting, and designed the right-to-left layouts. The Media Center separates formal statements from news, events, and multimedia. I continue to maintain the site as a volunteer.
 
-## Technical Skills
+[Visit the Council website](https://socotracouncil.org/)
 
-| Category | Technologies |
+## Education and teaching
+
+I graduated first in my Information Technology class at Socotra Archipelago University in 2025, earning **93.39% overall with honors**.
+
+As an instructor at the university, I taught practical sessions in C++, Java, artificial intelligence, software engineering, and computer fundamentals. I also helped supervise three graduation projects.
+
+## Research interests
+
+I’m interested in software engineering, data science, and computer vision.
+
+## Technical skills
+
+| Area | Languages and tools |
 | --- | --- |
-| Programming Languages | Java, C++, Python, C#, PHP, JavaScript, Dart |
-| Web Development | Laravel, ASP.NET, HTML, CSS, Bootstrap |
-| Mobile Development | Flutter |
-| Databases | Oracle, SQL Server, MySQL, PostgreSQL |
-| Computer Vision | OpenCV, EasyOCR |
-| Systems Analysis & Design | UML, ERD, DFD |
-| Tools & APIs | Git, GitHub, Postman, RESTful APIs |
+| Programming | Python, PHP, Java, C++, JavaScript, C#, Dart |
+| Web development | Laravel, ASP.NET, WordPress, HTML, CSS, Bootstrap |
+| Mobile development | Flutter |
+| Databases | MySQL, PostgreSQL, SQL Server, Oracle Database |
+| Computer vision and OCR | OpenCV, EasyOCR |
+| Systems analysis and design | UML, entity-relationship diagrams, data flow diagrams |
+| Development tools | Git, GitHub, Postman |
