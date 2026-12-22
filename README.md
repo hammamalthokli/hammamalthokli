@@ -4,7 +4,7 @@
 
 I graduated first in my class in Information Technology at Socotra Archipelago University. My academic interests include software engineering and data science.
 
-## Featured Project
+## Featured Projects
 
 ### [National ID Issuance System](https://github.com/hammamalthokli/national-id-issuance-system)
 
@@ -15,6 +15,15 @@ The system enables applicants to submit documents, pay fees, schedule appointmen
 We integrated computer vision and optical character recognition (OCR) to automate document processing and assist with verification.
 
 **Technologies:** Laravel, PHP, Python, MySQL, OpenCV, EasyOCR, REST APIs.
+### [Socotri Language Center for Studies and Research](https://github.com/hammamalthokli/socotri-language-center)
+
+I independently designed, developed, and deployed a WordPress-based website dedicated to preserving the Socotri language and cultural heritage.
+
+I am responsible for website administration, domain management, hosting configuration, and ongoing maintenance.
+
+**Technologies:** WordPress, Web Design, Web Hosting, Domain Management.
+
+[Live Website](https://www.socotrilanguage.center/)
 
 ## Technical Skills
 
